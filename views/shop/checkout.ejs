@@ -1,0 +1,20 @@
+<% for(let product of prods){ %>
+
+<h2><%= product.title %></h2>
+
+<p>Price: ₹<%= product.price %></p>
+
+<p>Quantity: <%= product.quantity %></p>
+
+<p>
+  Subtotal:
+  ₹<%= product.quantity * product.price %>
+</p>
+
+<hr>
+
+<% } %>
+
+<h1>Total: ₹<%= totalAmount %></h1>
+
+<a href="/admin/cart" class="btn">Back to Cart</a>
