@@ -18,3 +18,20 @@
 <h1>Total: ₹<%= totalAmount %></h1>
 
 <a href="/admin/cart" class="btn">Back to Cart</a>
+
+ <div class="card__actions">
+ <form action="/order" method="POST">
+  
+
+
+  <input
+    type="hidden"
+    name="total_price"
+    value="<%= totalAmount %>"
+  >
+
+
+
+  <button class="btn">Place Order</button>
+</form>
+</div>

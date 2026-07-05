@@ -1,0 +1,29 @@
+<%- include('../includes/head.ejs')%>
+    <link rel="stylesheet" href="/css/forms.css" />
+    <link rel="stylesheet" href="/css/product.css" />
+  </head>
+
+  <body>
+    <%- include('../includes/navigation.ejs')%>
+
+    <main>
+      <form class="product-form" action="/signup" method="POST">
+        <div class="form-control">
+          <!-- <label for="title">Title</label> -->
+            <input type="text" name="Name" id="title" placeholder="Name" />
+          <input type="email" name="Email" id="title" placeholder="email" />
+          <input
+  type="password"
+  name="password"
+  placeholder="password"
+  
+>
+  
+
+
+        </div>
+
+        <button class="btn" type="submit">Sign up</button>
+      </form>
+    </main>
+  <%- include ('../includes/end.ejs')%>

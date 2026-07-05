@@ -7,8 +7,7 @@
    <%- include('../includes/navigation.ejs')%>
 
     <main>
-      <!-- <h1>My Products</h1>
-      <p>List of all the products...</p> -->
+     
       <% if(prods.length > 0){%>
        
       <div class="grid">
@@ -29,7 +28,7 @@
           </div>
          
 
-<form action="/admin/admin" method="POST">
+<form action="/admin/Edit" method="POST">
 
   <input
     type="hidden"
@@ -59,16 +58,95 @@
     type="submit"
     name="action"
     value="edit"
+    class="btn"
   >
     EDIT
   </button>
+
+  
+
+</form>
+
+<form action="/admin/delete" method="POST">
+
+  <input
+    type="hidden"
+    name="productId"
+    value="<%= product.id %>"
+  >
+
+  <input
+    type="hidden"
+    name="title"
+    value="<%= product.title %>"
+  >
+
+  <input
+    type="hidden"
+    name="price"
+    value="<%= product.price %>"
+  >
+
+  <input
+    type="hidden"
+    name="detail"
+    value="<%= product.detail %>"
+  >
+
+  
 
   <button
     type="submit"
     name="action"
     value="delete"
+    class="btn"
   >
     DELETE
+  </button>
+
+</form>
+
+</form>
+
+<form action="/admin/add" method="POST">
+
+  <input
+    type="hidden"
+    name="id"
+    value="<%= product.id %>"
+  >
+
+  <input
+    type="hidden"
+    name="title"
+    value="<%= product.title %>"
+  >
+
+  <input
+    type="hidden"
+    name="price"
+    value="<%= product.price %>"
+  >
+
+  <input
+    type="hidden"
+    name="detail"
+    value="<%= product.detail %>"
+  >
+<input
+    type="hidden"
+    name="detail"
+    value="<%= product.quantity %>"
+  >
+  
+
+  <button
+    type="submit"
+    name="action"
+    value="addproduct"
+    class="btn"
+  >
+    AddProduct
   </button>
 
 </form>

@@ -1,11 +1,15 @@
 <header class="main-header">
   <nav class="main-header__nav">
     <ul class="main-header__item-list">
-      <li class="main-header__item">
+
+      <% if (isLoggedIn) { %>
+  <li class="main-header__item">
         <a class="<%= path === '/shop' ? 'active' : '' %>" href="/">Shop</a>
       </li>
       <li class="main-header__item">
-        <a class="<%= path === '/products' ? 'active' : '' %>" href="/products"
+        <a
+          class="<%= path === '/products' ? 'active' : '' %>"
+          href="/admin/products"
           >Products</a
         >
       </li>
@@ -14,7 +18,7 @@
           >Cart</a
         >
       </li>
-      <li class="main-header__item">
+       <li class="main-header__item">
         <a
           class="<%= path === '/admin' ? 'active' : '' %>"
           href="/admin/add-product"
@@ -23,11 +27,34 @@
       </li>
       <li class="main-header__item">
         <a
-          class="<%= path === '/admin/products' ? 'active' : '' %>"
+          class="<%= path === '/cart' ? 'active' : '' %>"
           href="/admin/admin"
           >Admin Products
         </a>
       </li>
+
+      <li class="main-header__item">
+        <a
+          class="<%= path === '/admin/products' ? 'active' : '' %>"
+          href="/order"
+          >Order Page
+        </a>
+      </li>
+
+<% }else{ %>
+      
+     
+      <li class="main-header__item">
+        <a class="<%= path === '/login' ? 'active' : '' %>" href="/login"
+          >Login
+        </a>
+      </li>
+      <li class="main-header__item">
+        <a class="<%= path === '/signup' ? 'active' : '' %>" href="/signup"
+          >Sign up
+        </a>
+      </li>
+      <% } %>
     </ul>
   </nav>
 </header>
